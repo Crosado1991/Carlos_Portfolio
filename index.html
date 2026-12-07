@@ -1,55 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Carlos Rosado Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Carlos Rosado — cybersecurity and IT operations portfolio.">
+<title>Carlos Rosado | Cybersecurity & IT Operations</title>
+<link rel="stylesheet" href="styles.css">
+<script src="portfolio.js" defer></script>
 </head>
 <body>
-    <header>
-        <img src="images/profile-pic.jpg" alt="Carlos Rosado" id="profile-pic">
-        <h1 id="portfolio-header">Carlos Rosado's Portfolio</h1>
-        <div id="description" style="display: none;">
-            <p>
-                I am a self-taught software developer with a strong passion for learning and growth. I've completed comprehensive courses on Udemy and freeCodeCamp, mastering programming languages such as Python, JavaScript, Java, HTML, and CSS.
-                My hands-on practice on platforms like LeetCode and GitHub has sharpened my problem-solving abilities and deepened my expertise in data structures and algorithms.
-                I am pursuing a Bachelor's Degree in Computer Science, which has armed me with a robust foundation of theoretical knowledge and valuable real-world experience.
-                I possess a solid understanding of computer science fundamentals, and my self-directed learning journey has provided me with the agility and adaptability essential for thriving in dynamic tech environments. 
-                My drive for innovation and eagerness to contribute to cutting-edge projects fuel my commitment to collaboration with like-minded professionals, allowing me to expand my skill set continually.
-            </p>
-        </div>
-    </header>
-
-    <main>
-        <section id="projects-section">
-            <h2>Projects</h2>
-            <div id="projects-container"></div>
-        </section>
-    </main>
-
-    <footer>
-        <h2>Contact Information</h2>
-        <p>
-            Phone: <a href="tel:5613967066">561-396-7066</a>
-        </p>
-        <p>
-            Email: <a href="mailto:carlosrosado2510@gmail.com">carlosrosado2510@gmail.com</a>
-        </p>
-    </footer>
-
-    <script src="projects.js"></script>
-    <script src="scripts.js"></script>
-    <script>
-        // Toggle description visibility
-        document.getElementById('portfolio-header').addEventListener('click', function() {
-            var description = document.getElementById('description');
-            if (description.style.display === 'none') {
-                description.style.display = 'block';
-            } else {
-                description.style.display = 'none';
-            }
-        });
-    </script>
-</body>
-</html>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="#home">CR <span>| CYBERSECURITY</span></a><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="career-goals.html">Career goals</a><a href="cover-letter.html">Introduction</a><a href="#contact">Contact</a></div></nav></header>
+<main id="main" class="wrap">
+<section id="home" class="hero"><img class="portrait" src="images/profile-pic.jpg" alt="Carlos Rosado"><p class="eyebrow">COMPTIA-CERTIFIED · WGU STUDENT</p><h1>Carlos Rosado</h1><h2>Cybersecurity &amp; IT Operations</h2><p>Combining healthcare industry experience, analytical problem-solving and technical knowledge to support secure and reliable technology environments.</p><div class="actions"><a class="button" href="#projects">View projects</a><a class="button secondary" href="#resume">View resume</a></div><div class="tags"><span>CompTIA A+</span><span>CompTIA Network+</span><span>CompTIA CIOS</span></div></section>
+<section id="about"><p class="eyebrow">01 / ABOUT</p><h2>About me</h2><p>I am a cybersecurity student at Western Governors University transitioning from healthcare operations into information technology and information security. My professional background has developed my communication, problem-solving and service skills. I am interested in IT support, network operations, identity and access management, and governance, risk and compliance.</p><article class="panel"><h3>Western Governors University</h3><p>B.S. Cybersecurity and Information Assurance</p><p>Expected graduation: December 2027</p><p>Currently studying for CompTIA Security+.</p></article></section>
+<section id="skills"><p class="eyebrow">02 / CAPABILITIES</p><h2>Technical skills &amp; certifications</h2><div class="grid"><article class="panel"><h3>IT &amp; Systems</h3><p>Windows, Linux, troubleshooting, mobile device management fundamentals</p></article><article class="panel"><h3>Networking</h3><p>TCP/IP, DNS, DHCP, network configuration and troubleshooting concepts</p></article><article class="panel"><h3>Cybersecurity</h3><p>Access control, security fundamentals, risk management and compliance concepts</p></article><article class="panel"><h3>Certifications</h3><p>CompTIA A+ · Network+ · CIOS</p><p class="muted">Security+: in progress</p><!-- Add verified Credly link here. --></article></div></section>
+<section id="projects"><p class="eyebrow">03 / PORTFOLIO</p><h2>Featured projects</h2><p>My planned hands-on labs and original case studies. Completed work and supporting evidence will be added as available.</p><div class="filters" role="group" aria-label="Filter projects"><button aria-pressed="true" data-filter="all">All</button><button aria-pressed="false" data-filter="it">IT Support</button><button aria-pressed="false" data-filter="noc">NOC</button><button aria-pressed="false" data-filter="iam">IAM</button><button aria-pressed="false" data-filter="grc">GRC</button></div><div class="grid" id="project-grid">
+<article class="panel project" data-category="it"><span class="status">Planned</span><h3>Windows &amp; Linux troubleshooting</h3><p>Document common system issues, diagnostic commands and resolutions in a virtual lab.</p><small>IT Support · Systems administration</small></article>
+<article class="panel project" data-category="noc"><span class="status">Planned</span><h3>Virtual network &amp; Wireshark lab</h3><p>Build an isolated network and analyze authorized lab traffic to troubleshoot connectivity.</p><small>NOC · TCP/IP · Packet analysis</small></article>
+<article class="panel project" data-category="iam"><span class="status">Planned</span><h3>Active Directory &amp; RBAC</h3><p>Configure test users, groups and permissions to demonstrate least privilege.</p><small>IAM · Identity management</small></article>
+<article class="panel project" data-category="grc"><span class="status">Planned</span><h3>Information security policy analysis</h3><p>Develop an original, sanitized case study of policy gaps, risks and recommended controls.</p><small>GRC · Policy · Risk</small></article>
+<article class="panel project" data-category="grc"><span class="status">Planned</span><h3>Healthcare security compliance</h3><p>Build a fictional healthcare risk assessment and security awareness plan.</p><small>GRC · HIPAA · Awareness</small></article>
+</div></section>
+<section id="experience"><p class="eyebrow">04 / EXPERIENCE</p><h2>Professional experience</h2><div class="grid"><article class="panel"><h3>Medica</h3><p>Healthcare operations and member support</p></article><article class="panel"><h3>SupportNinja</h3><p>Customer support experience</p></article><article class="panel"><h3>Uber</h3><p>Additional professional background</p></article></div></section>
+<section id="resume"><p class="eyebrow">05 / RESUME</p><h2>Professional resume</h2><p>A downloadable resume will be added after review.</p><!-- Once resume.pdf is present, replace the paragraph above with: <a class="button" href="resume.pdf" download>Download resume (PDF)</a> --></section>
+<section id="contact"><p class="eyebrow">06 / CONTACT</p><h2>Let's connect</h2><p>Open to opportunities in IT support, network operations, IAM and GRC.</p><div class="actions"><a class="button" href="mailto:carlos.rosadowgu@gmail.com">Email me</a><a class="button secondary" href="https://github.com/Crosado1991">GitHub</a></div></section>
+</main><footer class="wrap">© <span id="year">2026</span> Carlos Rosado · Cybersecurity &amp; IT Operations</footer>
+</body></html>
