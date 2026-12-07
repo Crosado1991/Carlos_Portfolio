@@ -184,6 +184,92 @@
         font-size: 2.7rem;
     }
 
+/* =================================
+   PROFESSIONAL RESUME CARDS
+   ================================= */
+
+.resume-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        2, minmax(0, 1fr)
+    );
+    gap: 24px;
+    margin: 30px 0;
+}
+
+.resume-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background: #131f31;
+    border: 1px solid #293a50;
+    border-radius: 14px;
+    padding: 30px;
+    transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.resume-card:hover {
+    transform: translateY(-5px);
+    border-color: #67d5fa;
+    box-shadow: 0 8px 30px
+        rgba(103, 213, 250, 0.12);
+}
+
+.resume-icon {
+    display: inline-block;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.resume-card h3 {
+    font-size: 1.3rem;
+    color: #e7edf6;
+    margin: 0 0 12px;
+}
+
+.resume-card p {
+    color: #a5b5c9;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.resume-download {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    margin-top: auto;
+    padding: 12px 20px;
+    border: 1px solid #67d5fa;
+    border-radius: 8px;
+    color: #67d5fa;
+    text-decoration: none;
+    text-align: center;
+    font-weight: 600;
+    transition: background 0.3s ease,
+                color 0.3s ease;
+}
+
+.resume-download:hover,
+.resume-download:focus-visible {
+    background: #67d5fa;
+    color: #0b1220;
+}
+
+/* Mobile Resume Layout */
+
+@media (max-width: 700px) {
+
+    .resume-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .resume-card {
+        padding: 24px;
+    }
+}
+
     .hero h2 {
         font-size: 1.5rem;
     }
