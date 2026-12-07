@@ -1,9 +1,30 @@
-const projects = {
-    "python-projects": [
-        { title: "Python Snake Game", description: "A classic Snake Game built in Python.", link: "https://github.com/Crosado1991/Snake_Game.git", imgSrc: "images/snake-game.jpg" },
-        { title: "Cheap Flight Finder", description: "A flight search tool to find affordable flights.", link: "https://github.com/Crosado1991/CheapFlightFinder.git", imgSrc: "images/cheap-flight-finder.jpg" },
-        { title: "Password Manager", description: "Securely manage passwords.", link: "https://github.com/Crosado1991/Password-Manager.git", imgSrc: "images/password-manager.jpg" },
-        { title: "KnightQuest", description: "2-D Game using Pygame.", link: "https://github.com/Crosado1991/Knight-Quest.git", imgSrc: "images/knight-quest.jpg" },
-        { title: "Playlist Creator", description: "Scrapes a playlist from Billboard's Top 100 chart for any specified date.", link: "https://github.com/Crosado1991/Time-Travel-Playlist-Creator.git", imgSrc: "images/playlist.jpg" }
-    ]
-};
+
+ // Filter projects without reloading the page.
+const buttons = document.querySelectorAll('[data-filter]');
+const projects = document.querySelectorAll('.project');
+
+buttons.forEach(button => {
+    button.addEventListener('click', () => {
+        const filter = button.dataset.filter;
+
+        buttons.forEach(item => {
+            item.setAttribute(
+                'aria-pressed',
+                String(item === button)
+            );
+        });
+
+        projects.forEach(project => {
+            project.hidden =
+                filter !== 'all' &&
+                project.dataset.category !== filter;
+        });
+    });
+});
+
+// Automatically update the copyright year.
+const year = document.getElementById('year');
+
+if (year) {
+    year.textContent = new Date().getFullYear();
+}
