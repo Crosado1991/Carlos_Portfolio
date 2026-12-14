@@ -651,5 +651,80 @@ footer {
 
 
 /* =================================
+   FEATURED CYBERSECURITY RESUME
+   ================================= */
+
+.featured-resume {
+    background: var(--panel);
+    border: 1px solid var(--accent);
+    border-radius: 14px;
+    padding: 32px;
+    margin: 30px 0;
+    box-shadow: 0 8px 30px
+        rgba(103, 213, 250, 0.08);
+}
+
+.featured-resume .resume-icon {
+    display: block;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.featured-resume .eyebrow {
+    color: var(--accent);
+    margin: 0 0 10px;
+}
+
+.featured-resume h3 {
+    font-size: 1.8rem;
+    color: var(--text);
+    margin: 0 0 15px;
+}
+
+.featured-resume p {
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+.featured-resume .tags {
+    margin: 20px 0;
+}
+
+.featured-download {
+    display: block;
+    width: 100%;
+    padding: 14px 20px;
+    margin-top: 25px;
+    background: var(--accent);
+    color: var(--bg);
+    border: 1px solid var(--accent);
+    border-radius: 8px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 700;
+    transition: background .3s ease,
+                color .3s ease;
+}
+
+.featured-download:hover,
+.featured-download:focus-visible {
+    background: transparent;
+    color: var(--accent);
+}
+
+@media (max-width: 600px) {
+
+    .featured-resume {
+        padding: 22px;
+    }
+
+    .featured-resume h3 {
+        font-size: 1.4rem;
+    }
+}
+
+/* END FEATURED RESUME STYLING */
+
+/* =================================
    END OF STYLESHEET
    ================================= */
